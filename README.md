@@ -1,4 +1,11 @@
-## Hi there 👋
+## Hi there,I'm Rudra Kumar Pathak 👋
+## About me
+👉 🤖 Integrated M.Tech AI Student 
+@ VIT Bhopal University 
+📍 Bhopal 
+💻 C++ & Python
+
+👉 I’m a first-year Integrated M.Tech AI student at VIT Bhopal University (2nd semester), passionate about learning C++ and Python. I enjoy problem solving and exploring Artificial Intelligence while continuously building my skills through projects and practice.
 
 <!--
 **Rudra-450/Rudra-450** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
